@@ -1,0 +1,70 @@
+{
+  "name": "@halo-dev/components",
+  "version": "2.22.0",
+  "description": "",
+  "keywords": [
+    "halo",
+    "halo-components",
+    "halo-dev",
+    "@halo-dev/components"
+  ],
+  "homepage": "https://github.com/halo-dev/halo/tree/main/ui/packages/components#readme",
+  "bugs": {
+    "url": "https://github.com/halo-dev/halo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/halo-dev/halo.git",
+    "directory": "ui/packages/components"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "@halo-dev",
+    "url": "https://github.com/halo-dev"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js"
+    },
+    "./dist/style.css": "./dist/style.css"
+  },
+  "main": "./dist/index.iife.js",
+  "jsdelivr": "./dist/index.iife.js",
+  "unpkg": "./dist/index.iife.js",
+  "module": "./dist/index.es.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "build-storybook": "storybook build",
+    "dev": "vite build --watch",
+    "storybook": "storybook dev -p 6006",
+    "test:unit": "vitest --run",
+    "test:unit:coverage": "vitest run --coverage",
+    "test:unit:ui": "vitest --watch --ui",
+    "test:unit:watch": "vitest --watch",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.app.json --composite false",
+    "prepublishOnly": "pnpm run build"
+  },
+  "dependencies": {
+    "floating-vue": "^5.2.2"
+  },
+  "devDependencies": {
+    "@storybook/addon-docs": "^10.0.8",
+    "@storybook/addon-links": "^10.0.8",
+    "@storybook/testing-library": "^0.0.14-next.2",
+    "@storybook/vue3-vite": "^10.0.8",
+    "eslint-plugin-storybook": "10.0.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "storybook": "^10.0.8"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.x",
+    "vue-router": "^4.6.x"
+  }
+}
